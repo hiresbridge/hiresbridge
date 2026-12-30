@@ -34,9 +34,10 @@ with `:8080` at the end, for example `http://192.168.1.50:8080`.
 
 ## What you need
 
-- Two Raspberry Pis (5 or 4), and one microSD card
+- Two Raspberry Pis (5, 500, 4 or 400), and one microSD card
 - A network cable between them
-- A USB network adapter (Realtek RTL8152 or RTL8153) that connects the Host to your router
+- A USB network adapter that connects the Host to your router. Most common ones should work: drivers for Realtek, ASIX
+  and standard USB adapters are included. We tested the Realtek RTL8153.
 - A DAC with USB
 - Your music on a USB drive, an NVMe drive (Raspberry Pi 5) or a NAS with NFS: FLAC, WAV or DSD (`.dsf`)
 

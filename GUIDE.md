@@ -11,8 +11,9 @@ The **Target** sits next to your DAC and passes the music on to it. You control 
 - One microSD card, 2 GB or larger. Everything on it will be erased.
 - One network cable between the two Raspberry Pis.
 - One USB network adapter for the Host, and a cable from it to your router.
-  Tested: Realtek RTL8152 and RTL8153. Drivers for common ASIX adapters and for standard USB
-  network adapters are included, but we have not tested them.
+  Tested: Realtek RTL8153 (1 Gbit/s). Drivers are also included for Realtek RTL8152 and RTL8156,
+  ASIX AX88179 and AX88772, and standard USB network adapters (CDC), but we have not tested them.
+  Plug the adapter in before you switch on the Host.
 - A DAC with USB.
 - Your music on an NVMe drive (Raspberry Pi 5), a USB drive or a NAS with NFS.
 - A computer with a card reader and [Raspberry Pi Imager](https://www.raspberrypi.com/software/).

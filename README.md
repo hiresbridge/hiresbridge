@@ -17,6 +17,8 @@ More about how it works: **[hiresbridge.com](https://hiresbridge.com)**
 
 ## Download
 
+> **Known problem in HiResBridge OS 0.9:** it only recognises the Chord Mojo 2. With any other DAC the player shows "no DAC" and nothing plays. A fix is on its way.
+
 Everything is on the **[Releases](../../releases/latest)** page.
 
 | File | What it is |
@@ -38,7 +40,7 @@ with `:8080` at the end, for example `http://192.168.1.50:8080`.
 - A network cable between them
 - A USB network adapter that connects the Host to your router. Most common ones should work: drivers for Realtek, ASIX
   and standard USB adapters are included. We tested the Realtek RTL8153.
-- A DAC with USB
+- A DAC with USB. Version 0.9 only works with the Chord Mojo 2, see [Download](#download)
 - Your music on a USB drive, an NVMe drive (Raspberry Pi 5) or a NAS with NFS: FLAC, WAV or DSD (`.dsf`)
 
 ## Getting started

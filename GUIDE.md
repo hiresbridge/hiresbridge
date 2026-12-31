@@ -15,6 +15,9 @@ The **Target** sits next to your DAC and passes the music on to it. You control 
   ASIX AX88179 and AX88772, and standard USB network adapters (CDC), but we have not tested them.
   Plug the adapter in before you switch on the Host.
 - A DAC with USB.
+  **Which DACs work:** the DAC must accept 32-bit samples (S32_LE).
+  DACs and USB headphones that accept only 16-bit or 24-bit samples do not play yet.
+  Version 0.9 works only with Chord Mojo DACs: please use 0.9.1 or later.
 - Your music on an NVMe drive (Raspberry Pi 5), a USB drive or a NAS with NFS.
 - A computer with a card reader and [Raspberry Pi Imager](https://www.raspberrypi.com/software/).
 

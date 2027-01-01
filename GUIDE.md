@@ -124,6 +124,28 @@ If the albums do not appear in your browser, reload the page.
 
 Now choose an album and press play.
 
+## Direct USB (experimental)
+
+Normally the Target plays through ALSA, the standard Linux sound system. With Direct USB, it talks to your DAC over USB
+with our own code. The music data is the same either way. Direct USB is new and experimental, so it is off until you choose it.
+
+1. Stop the music and turn the volume of your amplifier or headphones **down**.
+2. In the settings, set **DAC output** to **Direct USB**.
+3. After a few seconds the settings show what is in use, for example "working now: Direct USB · 8 ms".
+4. Press play and raise the volume slowly.
+
+Good to know:
+
+- If you change the output while music is playing, the change works after the music stops.
+- Your DAC needs USB Audio 2.0 at high speed and an asynchronous 32-bit stereo mode with feedback. If something is missing,
+  the settings say so and the music keeps playing through ALSA.
+- DSD goes to the DAC as DoP.
+- `dac-volume` does not work while Direct USB is in use. Switch to ALSA, set the volume, then switch back.
+- Leave **USB block** (8 ms) and **USB reserve** (32 ms) as they are. If the music drops out, try a USB reserve of 64 ms.
+- If something does not work, switch back to ALSA. **Copy DAC report** copies what your DAC says about itself, without its
+  serial number. Please send it to developer@hiresbridge.com.
+- In the desktop app you need version 1.0 for these settings. In a browser they are always there.
+
 ## The demo limits
 
 - After 30 minutes of playing, the music pauses at the end of a track. Open the settings, click
@@ -152,6 +174,7 @@ Useful commands:
 | `powerstop` | switches off both Raspberry Pis |
 | `update` | installs another version from a ZIP file, see below |
 | `target-restart` | restarts the Target, which is back in about 40 seconds |
+| `target-htop` | shows live how busy the Target is, press `q` to close it |
 | `dac-volume` | shows the USB volume setting of the DAC, if it has one |
 | `dac-volume 80` | sets it to 80 % and remembers it |
 | `ls /media/usb` | shows the names of the connected drives |

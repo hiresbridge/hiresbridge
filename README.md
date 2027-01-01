@@ -17,7 +17,7 @@ More about how it works: **[hiresbridge.com](https://hiresbridge.com)**
 
 ## Download
 
-> **HiResBridge OS 0.9.1** recognises other USB DACs too. Version 0.9 only recognised the Chord Mojo 2. The desktop app has not changed and is still version 0.9.
+> **New in 1.0: Direct USB (experimental), a shorter way to your DAC.** Our own code sends the music to your DAC over USB, without going through ALSA, the standard Linux sound system. USB interrupts the Target eight times less often, and its processor has half the work (measured on a Raspberry Pi 5 with DSD256). The music data is the same either way. It is off until you choose it: [how to use it](GUIDE.md#direct-usb-experimental).
 
 Everything is on the **[Releases](../../releases/latest)** page.
 

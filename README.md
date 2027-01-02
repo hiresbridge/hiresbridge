@@ -24,6 +24,7 @@ Everything is on the **[Releases](../../releases/latest)** page.
 | File | What it is |
 |---|---|
 | `HiResBridge-OS-…-rpi.img.xz` | Complete system for Host and Target, on one microSD card |
+| `HiResBridge-AudioLinux-…-rpi.tar.gz` | Host, Target and player for AudioLinux on two Raspberry Pis, instead of HiResBridge OS: [how to install it](AUDIOLINUX.md) |
 | `HiResBridge-Player-…-linux-arm64.tar.gz` | Desktop app, Linux ARM64: for a Raspberry Pi that you use as a computer. Not for the Host or the Target |
 | `HiResBridge-Player-…-linux-x64.tar.gz` | Desktop app, Linux x86-64: for a PC |
 | `HiResBridge-Player-…-windows-x64.zip` | Desktop app, Windows x86-64: for a PC |
@@ -31,7 +32,7 @@ Everything is on the **[Releases](../../releases/latest)** page.
 | `HiResBridge-OS-…-rpi-sources.tar` | Source code of the open-source software in HiResBridge OS. Not needed to play music |
 | `LICENSES.txt` | Licences of the open-source software in HiResBridge OS |
 
-You need HiResBridge OS. The desktop app is optional: the player also opens in any browser, at the address of your Host
+You need HiResBridge OS. If you already use AudioLinux on two Raspberry Pis, take the [AudioLinux package](AUDIOLINUX.md) instead. The desktop app is optional: the player also opens in any browser, at the address of your Host
 with `:8080` at the end, for example `http://192.168.1.50:8080`.
 
 ## What you need
@@ -91,7 +92,7 @@ A licence key removes both limits for good.
 
 © 2026 HiResBridge. This page is for downloads; the source code of HiResBridge itself is not published here.
 The sources and licences of the open-source software in HiResBridge OS are on the Releases page;
-the licences of the desktop app are inside its package.
+the licences of the desktop app and of the AudioLinux package are inside them.
 [Software and licences](https://hiresbridge.com/software.html)
 
 Raspberry Pi is a trademark of Raspberry Pi Ltd.

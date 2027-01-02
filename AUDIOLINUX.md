@@ -68,7 +68,7 @@ To remove HiResBridge, run `sudo ./install.sh --remove` on both. Your playlists,
 
 Settings › Sound › **DAC output**. The Target then sends the music to your DAC over USB with our own code, without ALSA. It is off until you choose it. Turn the volume down first.
 
-If it does not work with your DAC, press **Copy DAC report** in the same place and send us the report.
+If it does not work with your DAC, press **Copy DAC report** in the same place and paste the report in the [forum topic](https://audiophilestyle.com/forums/topic/72543-hiresbridge-i-wanted-a-playlist-so-i-built-a-player-and-network-transport/) or send it to us.
 
 ## Isolated cores (optional)
 
@@ -133,4 +133,4 @@ The green or red light in the top right corner of the player shows if the Target
 - Is it the right network interface? It is in `/etc/default/hiresbridge-host` on the Host and in `/etc/default/hiresbridge-target` on the Target.
 - Messages: `journalctl -u hiresbridge-host -n 50` on the Host, `journalctl -u hiresbridge-target -n 50` on the Target
 
-Questions: developer@hiresbridge.com
+Report a problem or ask a question in the [HiResBridge topic on Audiophile Style](https://audiophilestyle.com/forums/topic/72543-hiresbridge-i-wanted-a-playlist-so-i-built-a-player-and-network-transport/), or write to developer@hiresbridge.com. Please say which Raspberry Pis and which DAC you use, and add the messages from above.
